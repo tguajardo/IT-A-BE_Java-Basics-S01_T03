@@ -17,5 +17,16 @@ public class Month {
     public String toString() {
         return "Month='" + month + '\'';
     }
-    
+
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Month month1 = (Month) o;
+        return Objects.equals(getMonth(), month1.getMonth());
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hashCode(getMonth());
+    }
 }
