@@ -1,0 +1,50 @@
+package cat.itacademy.s01.t03.level1;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+public class Main {
+    public static void main(String[] args) {
+        List<Month> months = new ArrayList<>();
+        months.add(new Month("January"));
+        months.add(new Month("February"));
+        months.add(new Month("March"));
+        months.add(new Month("April"));
+        months.add(new Month("May"));
+        months.add(new Month("June"));
+        months.add(new Month("July"));
+        months.add(new Month("September"));
+        months.add(new Month("October"));
+        months.add(new Month("November"));
+        months.add(new Month("December"));
+
+        System.out.print("Month in pos 8: ");
+        System.out.println(months.get(7) + "\n");
+
+
+        months.add(7,new Month("August"));
+        System.out.print("New Month in pos 8: ");
+        System.out.println(months.get(7) + "\n");
+
+        Set<Month> hashMonths = new HashSet<>(months);
+
+        System.out.println("Size before: " + hashMonths.size());
+
+        boolean added = hashMonths.add(new Month("January"));
+
+        System.out.println("Duplicate added: " + added);
+        System.out.println("Size after: " + hashMonths.size() + "\n");
+
+        System.out.println("Months in ArrayList: ");
+        for (Month month : months) {
+            System.out.println(month);
+        }
+
+        System.out.println("\n\nMonths in HashSet: ");
+        for (Month month : hashMonths) {
+            System.out.println(month);
+        }
+    }
+}
