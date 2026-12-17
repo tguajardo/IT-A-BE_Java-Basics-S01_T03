@@ -1,9 +1,6 @@
 package cat.itacademy.s01.t03.level1;
 
-import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
+import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
@@ -38,12 +35,18 @@ public class Main {
         System.out.println("Size after: " + hashMonths.size() + "\n");
 
         System.out.println("Months in ArrayList: ");
-        for (Month month : months) {
+        Iterator<Month> iteratorList = months.iterator();
+
+        while (iteratorList.hasNext()) {
+            Month month = iteratorList.next();
             System.out.println(month);
         }
 
         System.out.println("\n\nMonths in HashSet: ");
-        for (Month month : hashMonths) {
+        Iterator<Month> iteratorHash = hashMonths.iterator();
+
+        while (iteratorHash.hasNext()) {
+            Month month = iteratorHash.next();
             System.out.println(month);
         }
     }
