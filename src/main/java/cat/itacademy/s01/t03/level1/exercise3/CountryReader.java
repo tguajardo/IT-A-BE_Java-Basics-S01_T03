@@ -17,10 +17,11 @@ public class CountryReader {
             while ((line = reader.readLine()) != null) {
                 String[] lineParts = line.split(" ");
                 if (lineParts.length == 2) {
-                    countries.put(lineParts[0].trim(), lineParts[1].trim());
+                    countries.put(lineParts[0].replace("_", " ").trim(),
+                            lineParts[1].replace("_", " ").trim());
                 }
             }
-        } catch (IOException e){
+        } catch (IOException e) {
             System.err.println("Error reading countries file: " + e.getMessage());
         }
         return countries;
