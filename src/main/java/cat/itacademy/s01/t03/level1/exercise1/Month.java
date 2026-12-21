@@ -3,19 +3,19 @@ package cat.itacademy.s01.t03.level1.exercise1;
 import java.util.Objects;
 
 public class Month {
-    private String month;
+    private final String name;
 
-    public Month(String month){
-        this.month = month;
+    public Month(String name){
+        this.name = name;
     }
 
     public String getMonth() {
-        return month;
+        return name;
     }
 
     @Override
     public String toString() {
-        return "Month='" + month + '\'';
+        return "Month='" + name + '\'';
     }
 
     @Override
