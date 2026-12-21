@@ -1,4 +1,4 @@
-package cat.itacademy.s01.t03.level1;
+package cat.itacademy.s01.t03.level1.exercise1;
 
 import java.util.Objects;
 
