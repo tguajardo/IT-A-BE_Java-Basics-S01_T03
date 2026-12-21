@@ -20,7 +20,7 @@ public class Main {
         System.out.println("Month in pos 8: " + months.get(7));
 
         System.out.println("Add \"August\" in position index 7");
-        months.add(7,new Month("August"));
+        months.add(7, new Month("August"));
         System.out.println("New Month in pos 8: " + months.get(7) + "\n");
 
         Set<Month> hashMonths = new HashSet<>(months);
@@ -34,7 +34,7 @@ public class Main {
         System.out.println("Size after: " + hashMonths.size() + "\n");
 
         System.out.println("Months in ArrayList (for loop): ");
-        for ( Month month : months){
+        for (Month month : months) {
             System.out.println(month);
         }
 

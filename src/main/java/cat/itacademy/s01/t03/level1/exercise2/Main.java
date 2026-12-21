@@ -6,12 +6,12 @@ import java.util.ListIterator;
 
 public class Main {
     public static void main(String[] args) {
-        List<Integer> numberList = new ArrayList<>(List.of(1,2,3,4,5,6,7,8,9,10));
+        List<Integer> numberList = new ArrayList<>(List.of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
 
         ListIterator<Integer> iteratorList = numberList.listIterator(numberList.size());
         List<Integer> invertedList = new ArrayList<>();
 
-        while (iteratorList.hasPrevious()){
+        while (iteratorList.hasPrevious()) {
             invertedList.add(iteratorList.previous());
         }
 

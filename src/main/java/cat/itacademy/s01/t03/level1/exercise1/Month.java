@@ -5,7 +5,7 @@ import java.util.Objects;
 public class Month {
     private final String name;
 
-    public Month(String name){
+    public Month(String name) {
         this.name = name;
     }
 
