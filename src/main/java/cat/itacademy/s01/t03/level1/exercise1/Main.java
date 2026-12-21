@@ -33,15 +33,12 @@ public class Main {
         System.out.println("Duplicate \"January\" added: " + added);
         System.out.println("Size after: " + hashMonths.size() + "\n");
 
-        System.out.println("Months in ArrayList: ");
-        Iterator<Month> iteratorList = months.iterator();
-
-        while (iteratorList.hasNext()) {
-            Month month = iteratorList.next();
+        System.out.println("Months in ArrayList (for loop): ");
+        for ( Month month : months){
             System.out.println(month);
         }
 
-        System.out.println("\n\nMonths in HashSet: ");
+        System.out.println("\n\nMonths in HashSet (iterator): ");
         Iterator<Month> iteratorHash = hashMonths.iterator();
 
         while (iteratorHash.hasNext()) {
